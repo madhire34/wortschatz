@@ -4,6 +4,18 @@ One row = one evening. Each row is a commit message you can type as-is, and a ta
 
 If an hour isn't enough, cut the task in half and commit the half. A small commit is worth more than a perfect day that never lands.
 
+## The hour itself
+
+| Minutes | What |
+|---|---|
+| 0–5 | Open the plan, read today's row, decide the smallest version that still counts |
+| 5–40 | Build it. No refactoring detours, no new dependencies unless the row says so |
+| 40–50 | `npm test` and click through it in the browser. Fix what broke |
+| 50–55 | `npm run typecheck && npm run build` — the same three commands CI runs |
+| 55–60 | Commit with the message from the row, push, done |
+
+If 55 minutes in it still doesn't build, commit what passes and finish tomorrow. An unbroken chain of small commits beats a perfect week that dies on day 3.
+
 ## Week 1 — a working slice
 
 | Day | Task (≈60 min) | Commit |
