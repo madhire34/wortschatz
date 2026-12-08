@@ -21,7 +21,7 @@ If 55 minutes in it still doesn't build, commit what passes and finish tomorrow.
 | Day | Task (≈60 min) | Commit |
 |---|---|---|
 | 1 | Scaffold Next.js + Tailwind, render 50 words as flip cards, keyboard control, SRS maths with tests. **Done.** | `feat: card deck and srs scheduling` |
-| 2 | Remember position and "seen" count in `localStorage`, so a refresh doesn't throw you back to card 1. | `feat: keep deck position across reloads` |
+| 2 | Remember position and "seen" count in `localStorage`, so a refresh doesn't throw you back to card 1. **Done.** | `feat: keep deck position across reloads` |
 | 3 | Filter bar: level (A1/A2/B1) and tag. URL query drives it, so a filtered deck can be shared. | `feat: filter deck by level and tag` |
 | 4 | Add Postgres via `docker-compose.yml` and Prisma. Schema: `Word`, `Review`. Migrate + seed from `words.json`. | `feat: persist words in postgres` |
 | 5 | `GET /api/words/due` — returns cards whose `dueAt` has passed, ordered oldest first. | `feat: due-cards endpoint` |

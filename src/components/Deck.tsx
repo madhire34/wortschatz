@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { STORAGE_KEY, parseProgress, serializeProgress } from '@/lib/progress';
 import { withArticle, type Word } from '@/lib/words';
 
 interface DeckProps {
@@ -11,6 +12,7 @@ export default function Deck({ words }: DeckProps) {
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [seen, setSeen] = useState(0);
+  const [restored, setRestored] = useState(false);
 
   const word = words[index];
   const total = words.length;
@@ -35,6 +37,30 @@ export default function Deck({ words }: DeckProps) {
       return !r;
     });
   }, []);
+
+  useEffect(() => {
+    let raw: string | null = null;
+    try {
+      raw = window.localStorage.getItem(STORAGE_KEY);
+    } catch {
+      raw = null;
+    }
+    const saved = parseProgress(raw, words.length);
+    setIndex(saved.index);
+    setSeen(saved.seen);
+    setRestored(true);
+  }, [words.length]);
+
+  // Only write back after the stored position has been read, so the first
+  // render of a returning visit cannot overwrite it with card 1.
+  useEffect(() => {
+    if (!restored) return;
+    try {
+      window.localStorage.setItem(STORAGE_KEY, serializeProgress({ index, seen }));
+    } catch {
+      // Private browsing or a full quota — the deck still works without memory.
+    }
+  }, [index, seen, restored]);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
