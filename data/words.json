@@ -1,0 +1,452 @@
+[
+  {
+    "de": "Apfel",
+    "article": "der",
+    "plural": "die Äpfel",
+    "en": "apple",
+    "example": "Ich kaufe einen Apfel.",
+    "level": "A1",
+    "tags": ["Alltag", "Essen"]
+  },
+  {
+    "de": "Zeitung",
+    "article": "die",
+    "plural": "die Zeitungen",
+    "en": "newspaper",
+    "example": "Er liest jeden Morgen die Zeitung.",
+    "level": "A1",
+    "tags": ["Alltag"]
+  },
+  {
+    "de": "Schlüssel",
+    "article": "der",
+    "plural": "die Schlüssel",
+    "en": "key",
+    "example": "Wo ist mein Schlüssel?",
+    "level": "A1",
+    "tags": ["Alltag"]
+  },
+  {
+    "de": "Fenster",
+    "article": "das",
+    "plural": "die Fenster",
+    "en": "window",
+    "example": "Bitte öffne das Fenster.",
+    "level": "A1",
+    "tags": ["Wohnung"]
+  },
+  {
+    "de": "Straße",
+    "article": "die",
+    "plural": "die Straßen",
+    "en": "street",
+    "example": "Ich wohne in dieser Straße.",
+    "level": "A1",
+    "tags": ["Stadt"]
+  },
+  {
+    "de": "Tisch",
+    "article": "der",
+    "plural": "die Tische",
+    "en": "table",
+    "example": "Das Buch liegt auf dem Tisch.",
+    "level": "A1",
+    "tags": ["Wohnung"]
+  },
+  {
+    "de": "Buch",
+    "article": "das",
+    "plural": "die Bücher",
+    "en": "book",
+    "example": "Ich lese gerade ein gutes Buch.",
+    "level": "A1",
+    "tags": ["Alltag"]
+  },
+  {
+    "de": "Tasche",
+    "article": "die",
+    "plural": "die Taschen",
+    "en": "bag",
+    "example": "Meine Tasche ist zu schwer.",
+    "level": "A1",
+    "tags": ["Alltag"]
+  },
+  {
+    "de": "Bahnhof",
+    "article": "der",
+    "plural": "die Bahnhöfe",
+    "en": "train station",
+    "example": "Der Zug fährt vom Hauptbahnhof ab.",
+    "level": "A1",
+    "tags": ["Reisen", "Stadt"]
+  },
+  {
+    "de": "Küche",
+    "article": "die",
+    "plural": "die Küchen",
+    "en": "kitchen",
+    "example": "Die Küche ist klein, aber hell.",
+    "level": "A1",
+    "tags": ["Wohnung"]
+  },
+  {
+    "de": "Wasser",
+    "article": "das",
+    "plural": "—",
+    "en": "water",
+    "example": "Ich trinke viel Wasser.",
+    "level": "A1",
+    "tags": ["Essen"]
+  },
+  {
+    "de": "Freund",
+    "article": "der",
+    "plural": "die Freunde",
+    "en": "friend (male)",
+    "example": "Mein Freund wohnt in Berlin.",
+    "level": "A1",
+    "tags": ["Menschen"]
+  },
+  {
+    "de": "Termin",
+    "article": "der",
+    "plural": "die Termine",
+    "en": "appointment",
+    "example": "Ich habe morgen einen Termin.",
+    "level": "A1",
+    "tags": ["Alltag", "Arbeit"]
+  },
+  {
+    "de": "Rechnung",
+    "article": "die",
+    "plural": "die Rechnungen",
+    "en": "invoice, bill",
+    "example": "Bitte schicken Sie mir die Rechnung.",
+    "level": "A2",
+    "tags": ["Arbeit", "Geld"]
+  },
+  {
+    "de": "Zimmer",
+    "article": "das",
+    "plural": "die Zimmer",
+    "en": "room",
+    "example": "Das Zimmer hat ein großes Fenster.",
+    "level": "A1",
+    "tags": ["Wohnung"]
+  },
+  {
+    "de": "Arzt",
+    "article": "der",
+    "plural": "die Ärzte",
+    "en": "doctor",
+    "example": "Ich gehe heute zum Arzt.",
+    "level": "A1",
+    "tags": ["Gesundheit"]
+  },
+  {
+    "de": "Wohnung",
+    "article": "die",
+    "plural": "die Wohnungen",
+    "en": "flat, apartment",
+    "example": "Die Wohnung kostet 800 Euro.",
+    "level": "A1",
+    "tags": ["Wohnung"]
+  },
+  {
+    "de": "Zug",
+    "article": "der",
+    "plural": "die Züge",
+    "en": "train",
+    "example": "Der Zug hat zwanzig Minuten Verspätung.",
+    "level": "A1",
+    "tags": ["Reisen"]
+  },
+  {
+    "de": "Arbeit",
+    "article": "die",
+    "plural": "die Arbeiten",
+    "en": "work",
+    "example": "Die Arbeit macht mir Spaß.",
+    "level": "A1",
+    "tags": ["Arbeit"]
+  },
+  {
+    "de": "Kollege",
+    "article": "der",
+    "plural": "die Kollegen",
+    "en": "colleague",
+    "example": "Mein Kollege hilft mir oft.",
+    "level": "A1",
+    "tags": ["Arbeit", "Menschen"]
+  },
+  {
+    "de": "Firma",
+    "article": "die",
+    "plural": "die Firmen",
+    "en": "company",
+    "example": "Die Firma hat zweihundert Mitarbeiter.",
+    "level": "A1",
+    "tags": ["Arbeit"]
+  },
+  {
+    "de": "Gehalt",
+    "article": "das",
+    "plural": "die Gehälter",
+    "en": "salary",
+    "example": "Das Gehalt wird am Monatsende gezahlt.",
+    "level": "A2",
+    "tags": ["Arbeit", "Geld"]
+  },
+  {
+    "de": "Bewerbung",
+    "article": "die",
+    "plural": "die Bewerbungen",
+    "en": "job application",
+    "example": "Ich schreibe heute eine Bewerbung.",
+    "level": "A2",
+    "tags": ["Arbeit", "Bewerbung"]
+  },
+  {
+    "de": "Vorstellungsgespräch",
+    "article": "das",
+    "plural": "die Vorstellungsgespräche",
+    "en": "job interview",
+    "example": "Das Vorstellungsgespräch ist am Montag.",
+    "level": "A2",
+    "tags": ["Arbeit", "Bewerbung"]
+  },
+  {
+    "de": "Vertrag",
+    "article": "der",
+    "plural": "die Verträge",
+    "en": "contract",
+    "example": "Ich unterschreibe den Vertrag morgen.",
+    "level": "A2",
+    "tags": ["Arbeit", "Bewerbung"]
+  },
+  {
+    "de": "Erfahrung",
+    "article": "die",
+    "plural": "die Erfahrungen",
+    "en": "experience",
+    "example": "Ich habe zwei Jahre Erfahrung mit React.",
+    "level": "A2",
+    "tags": ["Arbeit", "Bewerbung"]
+  },
+  {
+    "de": "Aufgabe",
+    "article": "die",
+    "plural": "die Aufgaben",
+    "en": "task",
+    "example": "Diese Aufgabe ist nicht schwer.",
+    "level": "A1",
+    "tags": ["Arbeit"]
+  },
+  {
+    "de": "Lösung",
+    "article": "die",
+    "plural": "die Lösungen",
+    "en": "solution",
+    "example": "Ich habe eine Lösung gefunden.",
+    "level": "A2",
+    "tags": ["Arbeit"]
+  },
+  {
+    "de": "Fehler",
+    "article": "der",
+    "plural": "die Fehler",
+    "en": "mistake, bug",
+    "example": "Der Code hat einen Fehler.",
+    "level": "A2",
+    "tags": ["Arbeit", "IT"]
+  },
+  {
+    "de": "Projekt",
+    "article": "das",
+    "plural": "die Projekte",
+    "en": "project",
+    "example": "Das Projekt startet im Januar.",
+    "level": "A2",
+    "tags": ["Arbeit", "IT"]
+  },
+  {
+    "de": "Anwendung",
+    "article": "die",
+    "plural": "die Anwendungen",
+    "en": "application (software)",
+    "example": "Die Anwendung läuft im Browser.",
+    "level": "A2",
+    "tags": ["IT"]
+  },
+  {
+    "de": "Datenbank",
+    "article": "die",
+    "plural": "die Datenbanken",
+    "en": "database",
+    "example": "Die Daten liegen in einer Datenbank.",
+    "level": "A2",
+    "tags": ["IT"]
+  },
+  {
+    "de": "Schnittstelle",
+    "article": "die",
+    "plural": "die Schnittstellen",
+    "en": "interface, API",
+    "example": "Die Schnittstelle liefert JSON zurück.",
+    "level": "B1",
+    "tags": ["IT"]
+  },
+  {
+    "de": "Benutzer",
+    "article": "der",
+    "plural": "die Benutzer",
+    "en": "user",
+    "example": "Der Benutzer meldet sich mit E-Mail an.",
+    "level": "A2",
+    "tags": ["IT"]
+  },
+  {
+    "de": "Anmeldung",
+    "article": "die",
+    "plural": "die Anmeldungen",
+    "en": "login, registration",
+    "example": "Die Anmeldung ist fehlgeschlagen.",
+    "level": "A2",
+    "tags": ["IT"]
+  },
+  {
+    "de": "Passwort",
+    "article": "das",
+    "plural": "die Passwörter",
+    "en": "password",
+    "example": "Ich habe mein Passwort vergessen.",
+    "level": "A1",
+    "tags": ["IT"]
+  },
+  {
+    "de": "Feierabend",
+    "article": "der",
+    "plural": "—",
+    "en": "end of the working day",
+    "example": "Um sechs Uhr ist Feierabend.",
+    "level": "A2",
+    "tags": ["Arbeit"]
+  },
+  {
+    "de": "Besprechung",
+    "article": "die",
+    "plural": "die Besprechungen",
+    "en": "meeting",
+    "example": "Die Besprechung dauert eine Stunde.",
+    "level": "A2",
+    "tags": ["Arbeit"]
+  },
+  {
+    "de": "Lebenslauf",
+    "article": "der",
+    "plural": "die Lebensläufe",
+    "en": "CV, résumé",
+    "example": "Mein Lebenslauf ist eine Seite lang.",
+    "level": "A2",
+    "tags": ["Bewerbung"]
+  },
+  {
+    "de": "Anschreiben",
+    "article": "das",
+    "plural": "die Anschreiben",
+    "en": "cover letter",
+    "example": "Das Anschreiben ist auf Deutsch.",
+    "level": "A2",
+    "tags": ["Bewerbung"]
+  },
+  {
+    "de": "Ausbildung",
+    "article": "die",
+    "plural": "die Ausbildungen",
+    "en": "vocational training",
+    "example": "Die Ausbildung dauert drei Jahre.",
+    "level": "A2",
+    "tags": ["Bewerbung", "Studium"]
+  },
+  {
+    "de": "Abschluss",
+    "article": "der",
+    "plural": "die Abschlüsse",
+    "en": "degree, graduation",
+    "example": "Ich habe meinen Abschluss 2026 gemacht.",
+    "level": "A2",
+    "tags": ["Studium", "Bewerbung"]
+  },
+  {
+    "de": "Note",
+    "article": "die",
+    "plural": "die Noten",
+    "en": "grade, mark",
+    "example": "Meine Note in Mathematik war gut.",
+    "level": "A2",
+    "tags": ["Studium"]
+  },
+  {
+    "de": "Sprache",
+    "article": "die",
+    "plural": "die Sprachen",
+    "en": "language",
+    "example": "Deutsch ist eine schwere Sprache.",
+    "level": "A1",
+    "tags": ["Sprache"]
+  },
+  {
+    "de": "Satz",
+    "article": "der",
+    "plural": "die Sätze",
+    "en": "sentence",
+    "example": "Der Satz ist zu lang.",
+    "level": "A1",
+    "tags": ["Sprache"]
+  },
+  {
+    "de": "Wort",
+    "article": "das",
+    "plural": "die Wörter",
+    "en": "word",
+    "example": "Dieses Wort kenne ich nicht.",
+    "level": "A1",
+    "tags": ["Sprache"]
+  },
+  {
+    "de": "Kenntnisse",
+    "article": "die",
+    "plural": "— (nur Plural)",
+    "en": "skills, knowledge",
+    "example": "Ich habe gute Kenntnisse in TypeScript.",
+    "level": "A2",
+    "tags": ["Bewerbung", "Arbeit"]
+  },
+  {
+    "de": "Sicherheit",
+    "article": "die",
+    "plural": "—",
+    "en": "security, safety",
+    "example": "Sicherheit ist im Netz wichtig.",
+    "level": "B1",
+    "tags": ["IT"]
+  },
+  {
+    "de": "Frühstück",
+    "article": "das",
+    "plural": "—",
+    "en": "breakfast",
+    "example": "Zum Frühstück esse ich Brot mit Käse.",
+    "level": "A1",
+    "tags": ["Essen"]
+  },
+  {
+    "de": "Zeit",
+    "article": "die",
+    "plural": "die Zeiten",
+    "en": "time",
+    "example": "Ich habe heute keine Zeit.",
+    "level": "A1",
+    "tags": ["Alltag"]
+  }
+]

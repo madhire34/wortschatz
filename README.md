@@ -1,0 +1,55 @@
+# Wortschatz
+
+A spaced-repetition trainer for German vocabulary. I am learning German to work in Germany, so I built the tool I use every day — and I am building it in public, **one hour and one commit a day for 30 days**.
+
+Day 1: 50 words, a flip card, keyboard control, and a scheduling algorithm with tests.
+
+![The deck, answer revealed](./docs/screenshot.png)
+
+## Why this exists
+
+Every portfolio app I built before this one stopped at the demo. Wortschatz is different in one way that matters: it has a real user on day one — me — and the roadmap is written down before the code, so progress is visible instead of claimed.
+
+It also fills the gaps I actually get asked about in interviews: unit tests, a scheduling algorithm with invariants, CI, containers, migrations, auth, and a deployed instance that keeps working.
+
+## What it does
+
+- A deck of German words with article, plural, translation and an example sentence.
+- Flip the card, move through the deck, track how many you have seen.
+- `src/lib/srs.ts` schedules each card with a small SM-2 variant: an ease factor, an interval, a repetition count and a lapse count. Four grades — again, hard, good, easy — produce four different distances. The function is pure and takes `now` as a parameter, which is what makes the 12 tests deterministic.
+- Day 1 keeps progress in memory; persistence arrives on day 4 with Postgres and Prisma, and the schedule becomes per user on day 17.
+
+## Stack
+
+Next.js (App Router) · TypeScript · Tailwind CSS · Vitest · GitHub Actions
+Coming on the roadmap: Prisma + PostgreSQL, Docker, auth, Playwright.
+
+## Run it
+
+```bash
+npm install
+npm run dev      # http://localhost:3000
+npm test         # scheduling tests
+npm run typecheck
+```
+
+The deck is `data/words.json` — plain JSON, no database needed yet.
+
+## The 30 days
+
+See [PLAN.md](./PLAN.md). Each day is one task that fits in an hour and one commit that leaves `main` green.
+
+## Rules I set for myself
+
+1. One commit per day, and it has to change something a user can see or a test can catch.
+2. If a day runs long, the commit gets smaller — not the day skipped.
+3. `main` stays deployable. Experiments go on a branch.
+4. The plan is public, so a missed day is visible. That is the point.
+
+## Status
+
+Day 1 of 30. Deployment on Vercel + Neon lands on day 7.
+
+---
+
+Built by [Mahanandi Reddy](https://github.com/madhire34) · [LinkedIn](https://www.linkedin.com/in/mahanandi08/) · [Portfolio](https://madhire34.github.io)

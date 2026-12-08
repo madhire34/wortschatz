@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f7f5f0;
+  background-image: radial-gradient(#d9d4c7 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* The card is a single button so keyboard users get one stop, not two. */
+.card-face {
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.card-face[data-visible='false'] {
+  opacity: 0;
+  transform: translateY(4px);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-face {
+    transition: none;
+  }
+}
