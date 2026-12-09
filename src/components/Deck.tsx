@@ -1,18 +1,22 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { STORAGE_KEY, parseProgress, serializeProgress } from '@/lib/progress';
+import { getStorageKey, parseProgress, serializeProgress } from '@/lib/progress';
 import { withArticle, type Word } from '@/lib/words';
 
 interface DeckProps {
   words: Word[];
+  level?: string;
+  tags?: string[];
 }
 
-export default function Deck({ words }: DeckProps) {
+export default function Deck({ words, level = '', tags = [] }: DeckProps) {
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [seen, setSeen] = useState(0);
   const [restored, setRestored] = useState(false);
+
+  const storageKey = useMemo(() => getStorageKey(level, tags), [level, tags]);
 
   const word = words[index];
   const total = words.length;
@@ -41,7 +45,7 @@ export default function Deck({ words }: DeckProps) {
   useEffect(() => {
     let raw: string | null = null;
     try {
-      raw = window.localStorage.getItem(STORAGE_KEY);
+      raw = window.localStorage.getItem(storageKey);
     } catch {
       raw = null;
     }
@@ -49,18 +53,18 @@ export default function Deck({ words }: DeckProps) {
     setIndex(saved.index);
     setSeen(saved.seen);
     setRestored(true);
-  }, [words.length]);
+  }, [words.length, storageKey]);
 
   // Only write back after the stored position has been read, so the first
   // render of a returning visit cannot overwrite it with card 1.
   useEffect(() => {
     if (!restored) return;
     try {
-      window.localStorage.setItem(STORAGE_KEY, serializeProgress({ index, seen }));
+      window.localStorage.setItem(storageKey, serializeProgress({ index, seen }));
     } catch {
       // Private browsing or a full quota — the deck still works without memory.
     }
-  }, [index, seen, restored]);
+  }, [index, seen, restored, storageKey]);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -81,7 +85,12 @@ export default function Deck({ words }: DeckProps) {
   );
 
   if (!word) {
-    return <p className="text-center text-ink/60">No words yet. Add some to data/words.json.</p>;
+    return (
+      <div className="rounded-2xl border border-ink/10 bg-white p-10 text-center">
+        <p className="text-ink/60">Keine Karten für diese Filter.</p>
+        <p className="mt-2 text-sm text-ink/40">Versuche andere Filter oder setze sie zurück.</p>
+      </div>
+    );
   }
 
   return (

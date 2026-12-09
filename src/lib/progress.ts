@@ -7,6 +7,11 @@ export interface DeckProgress {
 
 export const EMPTY_PROGRESS: DeckProgress = { index: 0, seen: 0 };
 
+export function getStorageKey(level: string, tags: string[]): string {
+  const tagStr = tags.sort().join(',');
+  return `${STORAGE_KEY}.${level || 'all'}.${tagStr || 'all'}`;
+}
+
 /**
  * Keeps a stored position inside the deck. Anything that is not a finite
  * number, or points past the end, falls back to a safe card instead of

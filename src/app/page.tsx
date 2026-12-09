@@ -1,7 +1,26 @@
 import Deck from '@/components/Deck';
+import FilterBar from '@/components/FilterBar';
 import { levels, words } from '@/lib/words';
+import { useSearchParams } from 'next/navigation';
+import { Suspense } from 'react';
 
 const TOTAL_DAYS = 30;
+
+function DeckWithFilters() {
+  const searchParams = useSearchParams();
+  const selectedLevel = searchParams.get('level') || '';
+  const selectedTags = searchParams.get('tags')?.split(',').filter(Boolean) || [];
+
+  const filteredWords = words.filter((word) => {
+    if (selectedLevel && word.level !== selectedLevel) return false;
+    if (selectedTags.length > 0) {
+      return selectedTags.some((tag) => word.tags.includes(tag));
+    }
+    return true;
+  });
+
+  return <Deck words={filteredWords} level={selectedLevel} tags={selectedTags} />;
+}
 
 export default function Home() {
   return (
@@ -11,7 +30,7 @@ export default function Home() {
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent">
             Wortschatz
           </p>
-          <p className="text-xs text-ink/40">Tag 1 / {TOTAL_DAYS}</p>
+          <p className="text-xs text-ink/40">Tag 3 / {TOTAL_DAYS}</p>
         </div>
         <h1 className="font-display text-3xl leading-tight text-ink sm:text-4xl">
           Deutsch lernen, eine Karte pro Minute.
@@ -23,7 +42,13 @@ export default function Home() {
         </p>
       </header>
 
-      <Deck words={words} />
+      <Suspense fallback={<div className="mb-6 h-20 animate-pulse rounded-lg bg-ink/5" />}>
+        <FilterBar />
+      </Suspense>
+
+      <Suspense fallback={<div className="h-96 animate-pulse rounded-lg bg-ink/5" />}>
+        <DeckWithFilters />
+      </Suspense>
 
       <footer className="mt-auto pt-14 text-xs text-ink/40">
         <p>

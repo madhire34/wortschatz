@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   EMPTY_PROGRESS,
   clampIndex,
+  getStorageKey,
   parseProgress,
   serializeProgress,
 } from './progress';
@@ -47,5 +48,30 @@ describe('serializeProgress', () => {
   it('round-trips through parseProgress', () => {
     const stored = serializeProgress({ index: 21, seen: 15 });
     expect(parseProgress(stored, 50)).toEqual({ index: 21, seen: 15 });
+  });
+});
+
+describe('getStorageKey', () => {
+  it('generates different keys for different filters', () => {
+    const key1 = getStorageKey('', []);
+    const key2 = getStorageKey('A1', []);
+    const key3 = getStorageKey('', ['Alltag']);
+    const key4 = getStorageKey('A1', ['Alltag', 'Essen']);
+
+    expect(key1).not.toBe(key2);
+    expect(key1).not.toBe(key3);
+    expect(key2).not.toBe(key4);
+    expect(key3).not.toBe(key4);
+  });
+
+  it('sorts tags consistently', () => {
+    const key1 = getStorageKey('A1', ['Essen', 'Alltag']);
+    const key2 = getStorageKey('A1', ['Alltag', 'Essen']);
+    expect(key1).toBe(key2);
+  });
+
+  it('handles empty filters', () => {
+    const key = getStorageKey('', []);
+    expect(key).toContain('all');
   });
 });
