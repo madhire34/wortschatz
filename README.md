@@ -2,7 +2,7 @@
 
 A spaced-repetition trainer for German vocabulary. I am learning German to work in Germany, so I built the tool I use every day — and I am building it in public, **one hour and one commit a day for 30 days**.
 
-Day 2: 50 words, a flip card, keyboard control, a scheduling algorithm with tests, and a deck that remembers where you stopped.
+Day 3: 50 words, a flip card, keyboard control, a scheduling algorithm with tests, a deck that remembers where you stopped, and filters for level and tags.
 
 ![The deck, answer revealed](./docs/screenshot.png)
 
@@ -16,8 +16,9 @@ It also fills the gaps I actually get asked about in interviews: unit tests, a s
 
 - A deck of German words with article, plural, translation and an example sentence.
 - Flip the card, move through the deck, track how many you have seen.
+- Filter by level (A1/A2/B1) and tags — URL query drives it, so a filtered deck can be shared.
 - `src/lib/srs.ts` schedules each card with a small SM-2 variant: an ease factor, an interval, a repetition count and a lapse count. Four grades — again, hard, good, easy — produce four different distances. The function is pure and takes `now` as a parameter, which is what makes the 12 tests deterministic.
-- `src/lib/progress.ts` survives a refresh: the card you stopped on and the number you have seen are written to `localStorage` and parsed defensively, so a stale or hand-edited entry falls back to card 1 instead of throwing. 8 more tests cover that.
+- `src/lib/progress.ts` survives a refresh: the card you stopped on and the number you have seen are written to `localStorage` and parsed defensively, so a stale or hand-edited entry falls back to card 1 instead of throwing. 8 more tests cover that. Each filter combination gets its own storage key.
 - Progress lives in the browser until day 4, when it moves into Postgres and Prisma; the schedule becomes per user on day 17.
 
 ## Stack
@@ -49,7 +50,7 @@ See [PLAN.md](./PLAN.md). Each day is one task that fits in an hour and one comm
 
 ## Status
 
-Day 2 of 30. Deployment on Vercel + Neon lands on day 7. CI runs typecheck, 20 tests and a production build on every push.
+Day 3 of 30. Deployment on Vercel + Neon lands on day 7. CI runs typecheck, 23 tests and a production build on every push.
 
 ---
 
