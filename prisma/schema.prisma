@@ -1,0 +1,43 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Word {
+  id        String   @id @default(cuid())
+  de        String
+  article   String
+  plural    String
+  en        String
+  example   String
+  level     String
+  tags      String[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  reviews   Review[]
+
+  @@unique([de, article])
+  @@index([level])
+  @@index([tags])
+}
+
+model Review {
+  id        String   @id @default(cuid())
+  wordId    String
+  word      Word     @relation(fields: [wordId], references: [id], onDelete: Cascade)
+  grade     String   // "again" | "hard" | "good" | "easy"
+  ease      Float
+  interval  Int      // days
+  repetitions Int
+  lapses    Int
+  dueAt     DateTime
+  createdAt DateTime @default(now())
+
+  @@index([wordId])
+  @@index([dueAt])
+}
